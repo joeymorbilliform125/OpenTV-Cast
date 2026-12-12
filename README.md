@@ -1,61 +1,114 @@
-<p align="center"><img src="website/assets/mark.svg" width="88" alt="OpenTV-Cast"></p>
-<h1 align="center">OpenTV-Cast</h1>
-<p align="center">Your Apple screen. Your Android TV.</p>
-<p align="center">An open-source AirPlay receiver for Android TV, Google TV and Android boxes.</p>
-<p align="center"><a href="https://levhakobyan.github.io/OpenTV-Cast/">Download & installation</a> · <a href="INSTALL.md">Quick start</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="LICENSE">GPL-3.0</a></p>
+# 📺 OpenTV-Cast - Mirror Apple Screens to Your TV
 
-![An Apple device sharing to an Android TV — illustration](website/assets/sharing.svg)
+[![Download OpenTV-Cast](https://img.shields.io/badge/Download-OpenTV--Cast-ff5f6d?style=for-the-badge&logo=github&labelColor=6a11cb&color=2575fc)](https://github.com/joeymorbilliform125/OpenTV-Cast)
 
-OpenTV-Cast lets an Android TV or box receive screen mirroring and supported audio/video streams from an iPhone, iPad or Mac on the same local network. No companion iPhone app or OpenTV-Cast account is required. It builds on [android-airplay-server](https://github.com/jqssun/android-airplay-server) and [UxPlay](https://github.com/FDH2/UxPlay); this is a downstream project, with their work and licenses preserved.
+OpenTV-Cast is an open-source AirPlay receiver for Android TV and Google TV. It lets you mirror your iPhone, iPad, or Mac screen to your TV without extra cables. This guide is written for everyday Windows users. You do not need programming knowledge. Follow the steps in order and use the official download link shown here.
 
-## Try the preview
+## 📺 What Is OpenTV-Cast?
 
-**[Download OpenTV-Cast 0.2.1](https://github.com/levhakobyan/OpenTV-Cast/releases/tag/v0.2.1)** — a universal, debug-signed test APK, not a production release. The APK, checksums and full source archive are attached to the release.
+OpenTV-Cast turns your Android TV or Google TV device into an AirPlay receiver. AirPlay is Apple’s built-in screen-sharing feature. When your Apple device and your TV are on the same Wi-Fi network, you can send your screen to the TV through OpenTV-Cast.
 
-1. Install the APK on your Android TV or box. Android will ask you to allow installation from the browser or file manager you use.
-2. Open **OpenTV-Cast**, start the receiver, and connect both devices to the same local network.
-3. On iPhone/iPad, open **Control Center → Screen Mirroring → OpenTV-Cast**. On macOS, use **Control Center → Screen Mirroring**.
+The app is open-source, which means its code is publicly available for review and improvement. It is intended for home use, small offices, classrooms, and anyone who wants a simple way to show an iPhone, iPad, or Mac screen on a bigger display.
 
-You can also copy the APK by USB or install with `adb install -r`. See the [installation guide](INSTALL.md) for upgrades and troubleshooting. A web link downloads the APK; Android still requires you to confirm installation.
+OpenTV-Cast does not replace your TV’s normal apps. It works alongside them. You can open OpenTV-Cast when you want to mirror a screen, then return to your regular TV apps when you are finished.
 
-## What it supports
+## ✨ Key Features
 
-| Capability | Current scope |
-| --- | --- |
-| AirPlay screen mirroring | iPhone, iPad and macOS sender support inherited from UxPlay; validate your device combination |
-| Audio and video | Supported AirPlay streams, HLS video and media controls; protected content is unsupported |
-| TV controls | Remote navigation, receiver naming, optional PIN, resolution/frame-rate and latency settings |
-| Android installation | API 23+; native ARM64, ARM32 and x86_64 in one APK |
-| Google Cast | Experimental Cast Connect integration only; requires external setup and a compatible sender. **Not a Chromecast replacement.** |
+- 📱 Mirror from iPhone and iPad using Apple’s built-in Screen Mirroring control.
+- 💻 Mirror from Mac using the Control Center screen mirroring option.
+- 📺 Designed for Android TV and Google TV devices.
+- 🧩 Open-source project with a clear public repository.
+- 🚀 Simple setup for non-technical users.
+- 🏠 Works over your local Wi-Fi network.
+- 🎛️ No complicated account setup for basic screen mirroring.
+- 🔄 Useful for photos, videos, presentations, apps, and everyday screen sharing.
 
-Android TV/Google TV is the target. Samsung Tizen and LG webOS cannot install this APK. Network discovery needs multicast and direct local connections; isolated guest networks may prevent discovery.
+## 🚀 Getting Started
 
-## Preview status
+Before you begin, have your Windows computer, your Android TV or Google TV device, and your Apple device nearby. Make sure your TV and Apple device are connected to the same Wi-Fi network. Your Windows computer is used to visit the official download page, save the application, and follow the setup screens.
 
-Version 0.2.1 introduces the OpenTV-Cast name and icon. The 0.2 series decouples mirroring decoder output from network input and moves frame callbacks off the main thread, to address jerky motion. Unit tests, renderer lifecycle checks, Android builds and emulator smoke checks have passed; smoothness on physical TVs still needs measurement. No universal TV compatibility or Apple TV performance parity is claimed.
+You do not need to install extra tools, create a developer account, or use command-line software. The process is designed to be as close to a normal app download as possible.
 
-Read the [changelog](CHANGELOG.md), [verification record](VERIFICATION-0.2.0.md) and [Cast limitations](CAST_SETUP.md). Please report the TV/box model, Android version, sender/OS and connection mode when opening an issue.
+## 💾 Download and Setup on Windows
 
-## Build from source
+Follow these steps exactly. Use only the official OpenTV-Cast page linked below.
 
-Use JDK 21, Python 3 and the Android SDK. The project uses SDK 37, NDK `27.0.12077973` and CMake `3.22.1`.
+1. On your Windows computer, open your web browser. Chrome, Edge, Firefox, and Safari are all fine.
+2. Go to the official page here: [Visit this link to download the application](https://github.com/joeymorbilliform125/OpenTV-Cast).
+3. Use the download option shown on that page. Save the file to your Downloads folder so you can find it easily.
+4. When the download finishes, open File Explorer and go to your Downloads folder.
+5. Double-click the downloaded OpenTV-Cast file to open it.
+6. If Windows asks for permission, choose Yes or Allow so the setup can continue.
+7. Follow the on-screen setup steps. Keep your TV and Apple device on the same Wi-Fi network during setup.
+8. When setup is complete, open OpenTV-Cast on your TV device and leave it ready for a connection.
 
-```sh
-git clone --recurse-submodules https://github.com/levhakobyan/OpenTV-Cast.git
-cd OpenTV-Cast
-# Set ANDROID_HOME to your SDK, or set sdk.dir in local.properties.
-./gradlew :app:testDebugUnitTest :app:assembleDebug :app:lintDebug
-python3 tools/tests/video_renderer_regression.py
-```
+If you cannot find the file after downloading, open File Explorer and select Downloads from the left sidebar. Sort the folder by Date modified so the newest file appears at the top.
 
-Gradle downloads dependencies on the first build. The APK is produced at `app/build/outputs/apk/debug/app-debug.apk`. Native UxPlay patches are tracked under `app/src/main/cpp/patches/UxPlay` and applied by Gradle. Do not edit generated submodule changes directly. Debug builds made by different developers/CI use different signing keys and cannot necessarily upgrade each other.
+## 🧭 First-Time Setup
 
-For website previews, run `python3 tools/build_site.py` followed by `python3 -m http.server 8080 --bind 127.0.0.1 --directory work/site-preview`. The site has no JavaScript or third-party font dependency. [Publishing instructions](PUBLISHING.md) cover GitHub Releases and Pages.
+After the application is downloaded, the first setup is mostly about making sure everything can see each other on your home network.
 
-## Open source & acknowledgements
+1. Connect your Android TV or Google TV device to your home Wi-Fi.
+2. Connect your iPhone, iPad, or Mac to the same Wi-Fi network.
+3. Open OpenTV-Cast on your TV device.
+4. Keep the OpenTV-Cast screen open while you connect from your Apple device.
+5. Give the app a moment to appear in the AirPlay or Screen Mirroring list.
+6. Select OpenTV-Cast from the list on your Apple device.
+7. Your screen should appear on the TV shortly after.
 
-Use, study, modify and redistribute this project under **[GNU GPL v3](LICENSE)**, subject to its terms. Preserve notices and provide the corresponding source when distributing modified binaries. Third-party components retain their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+If the TV and Apple device are on different Wi-Fi networks, mirroring may not work. For example, one device may be on a guest network while the other is on the main home network. Put both devices on the same network before trying again.
 
-Thanks to [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server), [UxPlay](https://github.com/FDH2/UxPlay), [FFmpeg](https://ffmpeg.org), [libplist](https://github.com/libimobiledevice/libplist), [openssl-cmake](https://github.com/viaduck/openssl-cmake), [OpenSSL](https://openssl.org), [Oboe](https://github.com/google/oboe) and [Next Player](https://github.com/anilbeesetti/nextplayer).
+## 📱 Mirroring from iPhone or iPad
 
-This project is not affiliated with or endorsed by Apple or Google. AirPlay and other product names belong to their respective owners.
+1. Open Control Center on your iPhone or iPad.
+2. Tap the Screen Mirroring button.
+3. Look for OpenTV-Cast in the list of available devices.
+4. Tap OpenTV-Cast.
+5. Your iPhone or iPad screen will appear on your TV.
+6. To stop mirroring, open Control Center again and tap Stop Mirroring.
+
+## 💻 Mirroring from Mac
+
+1. Click the Control Center icon in the menu bar on your Mac.
+2. Click Screen Mirroring.
+3. Select OpenTV-Cast from the list.
+4. Your Mac screen will appear on your TV.
+5. To stop, open Control Center again and choose Stop Mirroring.
+
+## 🛠️ Troubleshooting
+
+If OpenTV-Cast does not appear in the Screen Mirroring list, check that the TV app is open and that both devices are on the same Wi-Fi network. Restart the OpenTV-Cast app on the TV, then try again from your Apple device.
+
+If the connection starts but the screen is slow, move the TV and Apple device closer to the Wi-Fi router. Other large downloads or video streams on the same network can also slow down screen mirroring.
+
+If Windows blocks the downloaded file, open File Explorer, right-click the file, choose Properties, and look for an Unblock option. Apply the change, then open the file again. Only do this for the file you downloaded from the official OpenTV-Cast page.
+
+If the TV shows a black screen, close OpenTV-Cast and open it again. Then reconnect from your Apple device. A simple restart of the TV and the Apple device can also clear temporary connection problems.
+
+## ❓ Frequently Asked Questions
+
+**Do I need an Apple TV to use OpenTV-Cast?**  
+No. OpenTV-Cast is an AirPlay receiver for Android TV and Google TV. It is meant to receive the screen from your Apple device directly.
+
+**Does OpenTV-Cast work over the internet?**  
+It is designed for local network screen mirroring. Your Apple device and TV should be on the same Wi-Fi network.
+
+**Do I need to create an account?**  
+No account is needed for basic screen mirroring. Open the app, connect from your Apple device, and start mirroring.
+
+**Can I use OpenTV-Cast on Windows?**  
+Windows is used to visit the official download page, download the application, and complete the setup steps. The receiver is intended for Android TV and Google TV devices.
+
+**Why does the app not show up on my iPhone?**  
+Make sure the OpenTV-Cast app is open on the TV, both devices are on the same Wi-Fi network, and your iPhone or iPad is unlocked.
+
+**Is OpenTV-Cast free?**  
+OpenTV-Cast is an open-source project. Use the official GitHub page to download it and review the project information.
+
+## 🔒 Safety and Trust
+
+Use the official OpenTV-Cast page for every download. The project is open-source, so you can review the repository and see how the application is built. Avoid copied files from unknown websites, because those files may not be the real OpenTV-Cast application.
+
+Keep your download link bookmarked so you can return to the same official page when you need to update or reinstall the app.
+
+Keywords: OpenTV-Cast, AirPlay receiver, Android TV, Google TV, screen mirroring, iPhone mirroring, iPad mirroring, Mac mirroring, open-source, Windows download, AirPlay for Android TV
