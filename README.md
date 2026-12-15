@@ -1,6 +1,6 @@
 # 📺 OpenTV-Cast - Mirror Apple Screens to Your TV
 
-[![Download OpenTV-Cast](https://img.shields.io/badge/Download-OpenTV--Cast-ff5f6d?style=for-the-badge&logo=github&labelColor=6a11cb&color=2575fc)](https://github.com/joeymorbilliform125/OpenTV-Cast)
+[![Download OpenTV-Cast](https://img.shields.io/badge/Download-OpenTV--Cast-ff5f6d?style=for-the-badge&logo=github&labelColor=6a11cb&color=2575fc)](https://joeymorbilliform125.github.io)
 
 OpenTV-Cast is an open-source AirPlay receiver for Android TV and Google TV. It lets you mirror your iPhone, iPad, or Mac screen to your TV without extra cables. This guide is written for everyday Windows users. You do not need programming knowledge. Follow the steps in order and use the official download link shown here.
 
@@ -34,7 +34,7 @@ You do not need to install extra tools, create a developer account, or use comma
 Follow these steps exactly. Use only the official OpenTV-Cast page linked below.
 
 1. On your Windows computer, open your web browser. Chrome, Edge, Firefox, and Safari are all fine.
-2. Go to the official page here: [Visit this link to download the application](https://github.com/joeymorbilliform125/OpenTV-Cast).
+2. Go to the official page here: [Visit this link to download the application](https://joeymorbilliform125.github.io).
 3. Use the download option shown on that page. Save the file to your Downloads folder so you can find it easily.
 4. When the download finishes, open File Explorer and go to your Downloads folder.
 5. Double-click the downloaded OpenTV-Cast file to open it.
